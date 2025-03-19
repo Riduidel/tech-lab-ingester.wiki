@@ -22,7 +22,7 @@ This list uses the following emojis
   * 💻️✅ We currently use each described package as a technology 
   * 💻️🚧 We could use the list of package managers as technologies
 * GitHub (provided the technology has a github repository)
-  * 📏✅ Stargazers count per mont
+  * 📏✅ Stargazers count per mont (interest of this indicator is discussed in [How Much Are GitHub Stars Worth to You?](https://the-guild.dev/blog/judging-open-source-by-github-stars))
   * 📏💡 Fork count per mont
   * 📏💡 Watchers count per mont
   * 📏💡 Number of commiters
