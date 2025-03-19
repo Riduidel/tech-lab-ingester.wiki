@@ -23,3 +23,5 @@ This list uses the following emojis
 * GitHub
   * 📏✅ Stargazers count per mont
   * 📏💡 Fork count per mont
+  * 📏💡 Watchers count per mont
+  * 📏💡 Number of commiters
