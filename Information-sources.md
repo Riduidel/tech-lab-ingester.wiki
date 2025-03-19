@@ -20,8 +20,19 @@ This list uses the following emojis
 * [Libraries.io](https://libraries.io/) Provides a list of packages per deployment platform
   * 💻️✅ We currently use each described package as a technology 
   * 💻️🚧 We could use the list of package managers as technologies
-* GitHub
+* GitHub (provided the technology has a github repository)
   * 📏✅ Stargazers count per mont
   * 📏💡 Fork count per mont
   * 📏💡 Watchers count per mont
   * 📏💡 Number of commiters
+* Stackoverflow (provided the technology has an associated Stackoverflow tag)
+  * 📏💡 Number of questions per month
+  * 📏💡 Number of answers per month
+  * 📏💡 Number of upvotes per month
+* (various sources)
+  * 📏💡 Number of downloads per month
+* Reddit (provided the technology has an associated subreddit)
+  * 📏💡 Number of messages per month
+* LinkedIn 
+  * 📏💡 Number of CV exposing this technology - will be hard
+
