@@ -15,7 +15,7 @@ This list uses the following emojis
 * 📏 indicator
 
 ### Technologies and indicators
-* 💻️💡 [StackShare](https://stackshare.io/) can be scraped, and may provide an API
+* 💻️💡 [StackShare](https://stackshare.io/) can be scraped, and may provide an API (see also the [tech stack file format](https://www.businesswire.com/news/home/20231108514442/en/StackShare-Introduces-The-Tech-Stack-File---The-Universal-Standard-for-Tech-Stack-Data-to-Power-New-AI-Capabilities-and-Partner-Ecosystem))
 * 💻️💡 [DB Engines](https://db-engines.com/en/ranking) provides a consistent list of databases that could be used as an interesting domain specific technology list
 * [Libraries.io](https://libraries.io/) Provides a list of packages per deployment platform
   * 💻️✅ We currently use each described package as a technology 
