@@ -26,6 +26,7 @@ This list uses the following emojis
   * 📏💡 Fork count per mont
   * 📏💡 Watchers count per mont
   * 📏💡 Number of commiters
+  * 📏💡 h-index for these values - which may be computed as secondary indicators. See [GitHub Trends Analyzer](https://medium.com/@glebradchenko/how-i-decided-to-figure-out-which-technologies-are-popular-today-and-ended-up-creating-github-4135ed4b9ee4)
 * Stackoverflow (provided the technology has an associated Stackoverflow tag)
   * 📏💡 Number of questions per month
   * 📏💡 Number of answers per month
